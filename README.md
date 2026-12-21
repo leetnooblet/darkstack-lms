@@ -40,7 +40,10 @@ summary is reading comprehension, not string processing — and are
 documented as procedures with strict QA gates. The full runbook is
 [`pipeline/PIPELINE.md`](pipeline/PIPELINE.md); a plain-language walk
 through setup is [`START-HERE.md`](START-HERE.md); how the pieces fit
-together is [`docs/architecture.md`](docs/architecture.md).
+together is [`docs/architecture.md`](docs/architecture.md). Field
+notes on hosting the narrated audio — and troubleshooting it when a
+listener can't hear it — are in
+[`docs/audio-hosting-and-troubleshooting.md`](docs/audio-hosting-and-troubleshooting.md).
 
 ## Features
 

@@ -1,0 +1,48 @@
+SOC Pipeline Freshness Case Study Limited-Use License
+
+Copyright (c) 2026 the repository owner. All rights reserved except as
+expressly granted below.
+
+1. Permitted use
+
+You may use, copy, and modify this documentation, examples, and code (the
+"Work") for your own personal, educational, or internal defensive
+cybersecurity purposes, including use inside the organization where you work.
+You may share reports, findings, and defensive configurations that you create
+through your permitted use of the Work, provided they do not include or
+disclose a substantial portion of the Work itself.
+
+2. Restrictions
+
+Without prior written permission from the repository owner, you may not:
+
+- sell, rent, sublicense, or otherwise commercially exploit the Work;
+- redistribute, publish, or share the Work, in whole or in substantial part;
+- publish or distribute a modified or derivative version of the Work;
+- rebrand the Work or present it as your own;
+- include the Work in a product, skill pack, course, or paid service; or
+- remove or obscure copyright, attribution, or license notices.
+
+Using the Work internally while doing defensive security work is permitted.
+Selling or supplying the Work itself to a customer or another third party is
+not.
+
+3. Hosting-platform access
+
+Viewing or forking a repository through features provided by a hosting
+platform does not expand the rights granted by this license.
+
+4. No warranty
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, ACCURACY, OR NONINFRINGEMENT. You are responsible for reviewing all
+output and testing changes before relying on them or changing any system.
+
+IN NO EVENT SHALL THE REPOSITORY OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR ITS
+USE.
+
+5. Termination
+
+Permission under this license ends automatically if you violate its terms.
